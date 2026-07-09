@@ -1,0 +1,55 @@
+{
+  "personalInformation": {
+    "fullName": "Reyniel S. Oreña",
+    "course": "BSIT 3-1",
+    "aboutMe": "I am a BSIT student at Central Luzon State University who enjoys building practical, database-driven web systems. I like turning real-world processes, like clinic records or inventory tracking, into simple, working applications. Outside of school, I'm into photography, videography, and coffee, and I help lead Bible study sessions and organize events for our campus fellowship."
+  },
+
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "PHP",
+    "MySQL"
+  ],
+
+  "educationalBackground": {
+    "schoolName": "Central Luzon State University",
+    "degree": "Bachelor of Science in Information Technology",
+    "year": "2024 - present"
+  },
+
+  "projects": [
+    {
+      "title": "Dental Consultation System",
+      "description": "A web-based system for managing patient records, appointments, and consultation history for a dental clinic.",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"]
+    },
+    {
+      "title": "POS System",
+      "description": "A point-of-sale application for handling sales transactions, receipts, and daily sales tracking.",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"]
+    },
+    {
+      "title": "Gym Registration System",
+      "description": "A system for managing gym member sign-ups, membership plans, and renewal tracking.",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"]
+    },
+    {
+      "title": "Inventory Management System",
+      "description": "A system for tracking stock levels, recording item movement, and generating inventory reports.",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"]
+    },
+    {
+      "title": "User Management System",
+      "description": "A system for managing user accounts, roles, and access permissions within an application.",
+      "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"]
+    }
+  ],
+
+  "contactInformation": {
+    "email": "orenaniel@gmail.com",
+    "phone": "09455843099",
+    "portfolio": "https://github.com/reyistired"
+  }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<title>Reyniel S. Oreña — Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="halftone" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span class="brand">reyniel.dev</span>
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+      <span class="dot"></span>
+    </button>
+  </header>
+
+  <main class="wrap">
+
+    <section class="hero hero-grid fade-up" style="--delay:0.05s">
+      <div class="hero-copy">
+        <p class="label">portfolio</p>
+        <h1 id="fullName" class="pixel-title">loading…</h1>
+        <p id="course" class="course"></p>
+        <button id="toggleBtn" class="btn-primary">show portfolio</button>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-photo">
+          <img src="reypic.jpg" alt="Photo of Reyniel S. Oreña">
+        </div>
+      </div>
+    </section>
+
+    <div id="portfolioContent" class="hidden">
+
+      <section id="about" class="fade-up">
+        <p class="section-label">01 — about</p>
+        <p id="aboutMe" class="serif"></p>
+      </section>
+
+      <section id="skills" class="fade-up">
+        <p class="section-label">02 — skills</p>
+        <ul id="skillsList" class="pill-list"></ul>
+      </section>
+
+      <section id="education" class="fade-up">
+        <p class="section-label">03 — education</p>
+        <div id="educationDetails" class="hairline-card"></div>
+      </section>
+
+      <section id="projects" class="fade-up">
+        <p class="section-label">04 — projects</p>
+        <div id="projectsList" class="project-grid"></div>
+      </section>
+
+      <section id="contact" class="fade-up">
+        <p class="section-label">05 — contact</p>
+        <div id="contactDetails" class="hairline-card"></div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <span class="mono-small">© 2026 reyniel s. oreña</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
